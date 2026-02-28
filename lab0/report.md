@@ -1,8 +1,5 @@
 ## Lab0--Introduction to PyTorch
 
-史沐凡
-23307130075
-
 ### 1 Introduction
 
 **PyTorch** is an open-source machine learning library that offers a flexible dynamic computational graph and a rich set of APIs, enabling deep learning researchers and developers to easily implement complex neural network models.

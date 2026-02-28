@@ -1,8 +1,5 @@
 ## Lab3 -- Convolutional Neural Network
 
-史沐凡
-23307130075
-
 ### 1 Introduction
 
 Two problems exist in the multi-layer perceptron model:

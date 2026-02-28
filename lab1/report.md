@@ -1,8 +1,5 @@
 # Lab1--Multi-layer Perceptron
 
-史沐凡
-23307130075
-
 ## 1 Introduction
 
 **Multi-layer Perceptron** is a neural network composed of fully connected layers, with at least one **hidden layer**, and the output of each hidden layer is transformed through an **activation function**. Key features:  

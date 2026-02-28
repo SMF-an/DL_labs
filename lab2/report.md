@@ -1,8 +1,5 @@
 ## Lab2 -- House Prices Prediction
 
-史沐凡
-23307130075
-
 ### 1 Introduction
 
 **Kaggle** is a leading online platform for data science and machine learning. It hosts global competitions where participants solve real-world problems (e.g., image classification, predictive analytics) to win prizes.  

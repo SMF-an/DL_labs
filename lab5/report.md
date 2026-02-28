@@ -1,8 +1,5 @@
 ## Lab5 -- Machine Vision and Image Recognition
 
-史沐凡
-23307130075
-
 ### 1 ImageNet
 
 ![imagenet](figs/imagenet.png)
